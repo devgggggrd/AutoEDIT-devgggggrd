@@ -1,0 +1,78 @@
+{
+  "_note": "Example plan of a 29 s affiliate clip (talk to camera + product page screen recording + stand demo). Times are seconds in each source file.",
+  "output": "final.mp4",
+  "fps": 30,
+  "sources": {
+    "SR": "footage/ScreenRecording.mp4",
+    "hook": "footage/IMG_6875.MOV",
+    "tease": "footage/IMG_6876.MOV",
+    "stand": "footage/IMG_6880.MOV",
+    "sleep": "footage/IMG_6881.MOV",
+    "wipe": "footage/IMG_6882.MOV",
+    "verdict": "footage/IMG_6883.MOV",
+    "cta": "footage/IMG_6884.MOV",
+    "demo": "footage/IMG_6885.MOV"
+  },
+  "audio": [
+    ["hook", 1.45, 4.62], ["tease", 0.45, 3.50], ["stand", 2.05, 5.95], ["stand", 6.95, 7.95],
+    ["sleep", 0.40, 3.60], ["wipe", 1.55, 4.81], ["wipe", 6.65, 8.55], ["verdict", 0.85, 4.10],
+    ["cta", 1.00, 5.62], ["cta", 6.25, 8.28]
+  ],
+  "video": [
+    {"src": "SR", "in": 2.65, "out": 4.40, "anchor": [0.33, 0.54], "ramp": {"at": 0.40, "dur": 0.55, "to": 2.1}},
+    {"src": "hook", "in": 3.20, "out": 4.62, "z0": 1.10, "tout": true},
+    {"src": "tease", "in": 0.45, "out": 3.50, "z0": 1.00, "z1": 1.08, "tin": true, "tout": true},
+    {"src": "stand", "in": 2.05, "out": 2.90, "z0": 1.10, "tin": true},
+    {"src": "demo", "in": 0.60, "out": 2.00, "z0": 1.00, "z1": 1.06, "anchor": [0.5, 0.5]},
+    {"src": "stand", "in": 4.30, "out": 4.90, "z0": 1.18},
+    {"src": "demo", "in": 40.20, "out": 41.23, "z0": 1.00, "z1": 1.05, "anchor": [0.5, 0.5]},
+    {"src": "stand", "in": 6.95, "out": 7.95, "z0": 1.00, "tout": true},
+    {"src": "sleep", "in": 0.40, "out": 3.60, "z0": 1.00, "z1": 1.10, "tin": true, "tout": true},
+    {"src": "wipe", "in": 1.55, "out": 4.81, "z0": 1.00, "z1": 1.08, "tin": true},
+    {"src": "wipe", "in": 6.65, "out": 8.55, "z0": 1.15, "tout": true},
+    {"src": "verdict", "in": 0.85, "out": 4.10, "z0": 1.00, "z1": 1.10, "tin": true, "tout": true},
+    {"src": "cta", "in": 1.00, "out": 2.65, "z0": 1.00, "tin": true},
+    {"src": "cta", "in": 2.65, "out": 5.62, "z0": 1.20, "z1": 1.25},
+    {"src": "cta", "in": 6.25, "out": 8.28, "z0": 1.10}
+  ],
+  "labels": [
+    {"from": ["out", 0.0], "to": ["hook", 4.62], "text": "ขายแล้ว 91.9K ชิ้น", "style": "Hook", "icon": "fire-flame-curved"},
+    {"from": ["tease", 0.62], "to": ["tease", 3.50], "text": "ราคาเฉลยท้ายคลิป"},
+    {"from": ["stand", 2.05], "to": ["stand", 7.95], "text": "ตั้งดูก็ได้ เอนจดก็ได้"},
+    {"from": ["sleep", 0.45], "to": ["sleep", 3.60], "text": "ปิดฝา จอดับเอง"},
+    {"from": ["wipe", 2.66], "to": ["wipe", 8.55], "text": "เลอะก็เช็ดออก"},
+    {"from": ["verdict", 0.95], "to": ["verdict", 4.10], "text": "ลองแล้ว คุ้มไหม?", "icon": "thumbs-up"},
+    {"from": ["cta", 2.70], "to": ["cta", 5.62], "text": "จาก 478 เหลือ 211", "icon": "badge-percent"},
+    {"from": ["cta", 6.30], "to": ["cta", 8.28], "text": "ตะกร้าซ้ายล่าง", "icon": "shopping-cart"}
+  ],
+  "icons": [
+    {"name": "arrow-down-left", "from": ["cta", 6.30], "to": ["cta", 8.28], "x": 90, "y": 1430, "w": 170}
+  ],
+  "subs": [
+    ["hook", 1.45, 3.20, "เคสที่ขายไปเกือบแสนชิ้น"], ["hook", 3.24, 4.62, "ผมเลยซื้อมาลองครับ"],
+    ["tease", 0.55, 1.62, "เดี๋ยวผมลองให้ดูเลย"], ["tease", 1.62, 3.50, "ส่วนราคา เดี๋ยวบอกท้ายคลิปนะครับ"],
+    ["stand", 2.05, 3.42, "พับแบบนี้เป็นขาตั้ง"], ["stand", 3.42, 4.35, "ดู Lecture ได้"],
+    ["stand", 4.35, 5.95, "พับอีกที เป็นแบบต่ำ"], ["stand", 6.95, 7.95, "สามารถจดได้"],
+    ["sleep", 0.45, 1.88, "ปิดฝา จอดับเอง"], ["sleep", 1.88, 3.60, "เปิดมา จอก็ติดเลย"],
+    ["wipe", 1.55, 2.62, "หลังเคสกันคราบ"], ["wipe", 2.62, 3.80, "เลอะก็เช็ดออก"],
+    ["wipe", 6.70, 8.55, "แถมยังหุ้มรอบตัวเครื่องอีกด้วย"],
+    ["verdict", 0.90, 1.80, "ผมลองมาแล้ว"], ["verdict", 1.80, 3.22, "สมกับที่ขายได้เกือบแสนชิ้น"],
+    ["verdict", 3.22, 4.10, "ผมว่าคุ้มนะ"],
+    ["cta", 1.05, 2.66, "ปกติราคาเกือบ 500"], ["cta", 2.66, 3.86, "ตอนนี้แค่ 200 นิดๆ"],
+    ["cta", 3.86, 5.62, "มีทั้งดำ เทา แล้วก็ชมพู"], ["cta", 6.28, 8.28, "ตะกร้าซ้ายล่าง กดได้เลยครับ"]
+  ],
+  "sfx": {
+    "library": {
+      "whoosh": {"file": "1491.mp3", "gain": -10, "peak": 0.30},
+      "pop": {"file": "2358.mp3", "gain": -9, "peak": 0.02},
+      "ding": {"file": "2864.mp3", "gain": -24, "peak": 0.08, "max_len": 1.2}
+    },
+    "whoosh_on_transitions": true,
+    "pop_on_labels": true,
+    "extra": [
+      {"sound": "pop", "at": ["piece", 4]},
+      {"sound": "pop", "at": ["piece", 6]},
+      {"sound": "ding", "at": ["cta", 2.70]}
+    ]
+  }
+}

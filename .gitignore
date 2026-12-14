@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+autoedit_build/
+*.mp4
+*.MOV
+*.mov
